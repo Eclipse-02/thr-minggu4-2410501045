@@ -1,8 +1,7 @@
-import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import { createMaterialTopTabNavigator } from "@react-navigation/material-top-tabs";
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { withLayoutContext } from "expo-router";
 import 'react-native-reanimated';
-import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { ChecklistProvider } from '@/context/ChecklistContext';
 import { DestinationProvider } from "@/context/DestinationContext";
@@ -10,6 +9,7 @@ import { ExpenseProvider } from '@/context/ExpensesContext';
 import { ThemeProvider } from '@/context/ThemeContext';
 import useTheme from "@/hooks/useTheme";
 
+import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import Header from '@/components/header';
 
 export const unstable_settings = {

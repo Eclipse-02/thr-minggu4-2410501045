@@ -36,7 +36,7 @@ export default function Dashboard() {
       className="flex-1"
       showsVerticalScrollIndicator={false}
     >
-      <View className="h-full flex-col bg-gray-50 dark:bg-gray-900">
+      <View className="h-screen flex-col bg-gray-50 dark:bg-gray-900">
         <View className="p-4 grid-4">
           {/* Summary Cards */}
           <SummaryCard
