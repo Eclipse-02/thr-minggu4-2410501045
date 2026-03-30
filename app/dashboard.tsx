@@ -2,9 +2,7 @@ import React from 'react';
 import { ScrollView, View } from 'react-native';
 
 import '@/global.css'
-import { SafeAreaView } from 'react-native-safe-area-context';
 
-import Header from '@/components/header';
 import QuickTips from '@/components/dashboard/quick-tips';
 import SummaryCard from '@/components/dashboard/summary-card';
 import ProgressIndicator from '@/components/dashboard/progress-indicator';

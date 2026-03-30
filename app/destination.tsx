@@ -1,10 +1,8 @@
 import React, { useState } from 'react'
 import { View, Text, ScrollView } from 'react-native'
-
-import { SafeAreaView } from 'react-native-safe-area-context';
+;
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 
-import Header from '@/components/header';
 import QuickAdd from '@/components/quick-add';
 import DataItem from '@/components/data-item';
 import HeaderDesc from '@/components/header-desc';

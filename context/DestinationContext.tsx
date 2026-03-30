@@ -37,7 +37,6 @@ export function DestinationProvider({
         initialState
     );
 
-    // Load
     useEffect(() => {
         const load = async () => {
             try {
@@ -54,7 +53,6 @@ export function DestinationProvider({
         load();
     }, []);
 
-    // Save
     useEffect(() => {
         const save = async () => {
             try {

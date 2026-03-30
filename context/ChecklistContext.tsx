@@ -15,21 +15,17 @@ import {
     initialState,
 } from "./ChecklistReducer";
 
-// --- Storage Key ---
 const STORAGE_KEY = "CHECKLIST_ITEMS";
 
-// --- Context Type ---
 type ChecklistContextType = {
     state: ChecklistState;
     dispatch: React.Dispatch<ChecklistAction>;
 };
 
-// --- Create Context ---
 const ChecklistContext = createContext<ChecklistContextType | undefined>(
     undefined
 );
 
-// --- Provider ---
 export function ChecklistProvider({
     children,
 }: {
@@ -40,7 +36,6 @@ export function ChecklistProvider({
         initialState
     );
 
-    // --- Load from AsyncStorage ---
     useEffect(() => {
         const loadData = async () => {
             try {
@@ -57,7 +52,6 @@ export function ChecklistProvider({
         loadData();
     }, []);
 
-    // --- Save to AsyncStorage ---
     useEffect(() => {
         const saveData = async () => {
             try {
@@ -80,7 +74,6 @@ export function ChecklistProvider({
     );
 }
 
-// --- Hook (base) ---
 export function useChecklistContext() {
     const context = useContext(ChecklistContext);
     if (!context) {

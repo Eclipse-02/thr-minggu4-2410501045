@@ -1,11 +1,9 @@
 import React, { useState } from 'react'
 import { View, Text, ScrollView, TouchableOpacity } from 'react-native'
 
-import { SafeAreaView } from 'react-native-safe-area-context';
 import Feather from '@expo/vector-icons/Feather';
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 
-import Header from '@/components/header';
 import EmptyListCard from '@/components/empty-list-card';
 import SummaryCard from '@/components/expenses/summary-card';
 import ExpenseForm from '@/components/expenses/expense-form';
