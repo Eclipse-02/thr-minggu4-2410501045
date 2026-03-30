@@ -12,5 +12,4 @@ export type DestinationAction =
     | { type: "SET_ITEMS"; payload: DestinationItem[] }
     | { type: "ADD_ITEM"; payload: string }
     | { type: "TOGGLE_ITEM"; payload: string }
-    | { type: "REMOVE_ITEM"; payload: string }
-    | { type: "CLEAR_ALL" };
+    | { type: "REMOVE_ITEM"; payload: string };

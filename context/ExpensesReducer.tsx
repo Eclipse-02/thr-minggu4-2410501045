@@ -33,9 +33,6 @@ export function expenseReducer(
                 ),
             };
 
-        case "CLEAR_ALL":
-            return initialState;
-
         default:
             return state;
     }

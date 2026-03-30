@@ -51,9 +51,6 @@ export function checklistReducer(
                 ),
             };
 
-        case "CLEAR_ALL":
-            return initialState;
-
         default:
             return state;
     }

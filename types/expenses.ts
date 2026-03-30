@@ -19,5 +19,4 @@ export type ExpenseState = {
 export type ExpenseAction =
     | { type: "SET_ITEMS"; payload: ExpenseItem[] }
     | { type: "ADD_ITEM"; payload: Omit<ExpenseItem, "id" | "createdAt"> }
-    | { type: "REMOVE_ITEM"; payload: string }
-    | { type: "CLEAR_ALL" };
+    | { type: "REMOVE_ITEM"; payload: string };

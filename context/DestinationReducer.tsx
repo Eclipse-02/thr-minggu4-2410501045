@@ -51,9 +51,6 @@ export function destinationReducer(
                 ),
             };
 
-        case "CLEAR_ALL":
-            return initialState;
-
         default:
             return state;
     }
