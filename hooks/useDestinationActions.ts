@@ -16,10 +16,6 @@ export default function useDestinationActions() {
         dispatch({ type: "REMOVE_ITEM", payload: id });
     };
 
-    const clearAll = () => {
-        dispatch({ type: "CLEAR_ALL" });
-    };
-
     const totalItems = state.items.length;
 
     const visitedItems = useMemo(
@@ -36,7 +32,6 @@ export default function useDestinationActions() {
         addItem,
         toggleItem,
         removeItem,
-        clearAll,
         totalItems,
         visitedItems,
         progress,

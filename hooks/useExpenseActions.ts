@@ -22,10 +22,6 @@ export default function useExpenseActions() {
         dispatch({ type: "REMOVE_ITEM", payload: id });
     };
 
-    const clearAll = () => {
-        dispatch({ type: "CLEAR_ALL" });
-    };
-
     const totalAmount = useMemo(() => {
         return state.items.reduce((sum, item) => sum + item.amount, 0);
     }, [state.items]);
@@ -69,7 +65,6 @@ export default function useExpenseActions() {
         items: state.items,
         addItem,
         removeItem,
-        clearAll,
         totalAmount,
         totalTransactions,
         categorySummary,

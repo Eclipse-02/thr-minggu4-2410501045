@@ -15,10 +15,6 @@ export default function useChecklistActions() {
         dispatch({ type: "REMOVE_ITEM", payload: id });
     };
 
-    const clearAll = () => {
-        dispatch({ type: "CLEAR_ALL" });
-    };
-
     const totalItems = state.items.length;
 
     const checkedItems = state.items.filter(
@@ -34,7 +30,6 @@ export default function useChecklistActions() {
         addItem,
         toggleItem,
         removeItem,
-        clearAll,
         totalItems,
         checkedItems,
         progress,
